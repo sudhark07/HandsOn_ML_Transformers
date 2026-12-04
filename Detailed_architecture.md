@@ -17,9 +17,9 @@ They limits parallelization and slows training on long sequences. **More memory*
 
 **LSTM (Long Short-Term Memory) Limitations**
 
-• Higher computational cost: Multiple gates and a separate cell state mean more parameters, slower training, and higher memory use than vanilla RNNs and GRUs.
-• Sequential bottleneck: Must step through time one token or step at a time, making large-scale parallel training harder.
-• Long-range limits: Much better than plain RNNs, yet still prone to losing track over very long sequences.
+• Higher computational cost: Multiple gates and a separate cell state mean more parameters, slower training, and higher memory use than vanilla RNNs and GRUs.  
+• Sequential bottleneck: Must step through time one token or step at a time, making large-scale parallel training harder.  
+• Long-range limits: Much better than plain RNNs, yet still prone to losing track over very long sequences.  
 • Overfitting risk: Extra parameters can overfit when training data is small.
 
 **GRU (Gated Recurrent Unit) Limitations**
