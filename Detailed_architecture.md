@@ -57,11 +57,11 @@ Both Encoding & Decoding starts in parallel. In the original paper, 6 encoder an
 
 So, Transformers help to create a powerful network to translate large no. of sentences and pages.  
 
-**Step-by-step flow:*. 
+**Step-by-step flow:**. 
 
 Residual connection for not to forget the memory, it avoids vanishing gradient problem.  
 
-**Key Limitations to Keep in Mind**. 
+**Key Limitations to Keep in Mind** 
 
 • Quadratic memory cost (O(n²)): Comparing every token to every other token means doubling sequence length quadruples memory and compute needs.  
 • Data hungry: Because they lack built-in sequential inductive bias, Transformers generally require massive datasets to outperform LSTMs or GRUs on smaller tasks.
