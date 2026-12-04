@@ -57,7 +57,7 @@ Both Encoding & Decoding starts in parallel. In the original paper, 6 encoder an
 
 So, Transformers help to create a powerful network to translate large no. of sentences and pages.  
 
-**Step-by-step flow:*.   
+**Step-by-step flow:*.  
 
 Residual connection for not to forget the memory, it avoids vanishing gradient problem.  
 
