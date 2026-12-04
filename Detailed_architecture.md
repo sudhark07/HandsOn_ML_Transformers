@@ -29,9 +29,9 @@ They limits parallelization and slows training on long sequences. **More memory*
 • Persistent gradient & long-context hurdles: Can still face vanishing gradients and struggle with very long-range dependencies or overfitting on small datasets.
 
 To overcome these issues, Google proposed an architecture in 2017, published a paper "Attention is All you need".  
-It is the base for transformers used in most of LLMs today. Transformer parses complete sentences. It uses self attention concept to find the relationship among the words in a sentence.
+It is the base for transformers used in most of the LLMs today. Transformer parses complete sentences. It uses self attention concept to find the relationship among the words in a sentence.
 
-**The Cat sat on the mat because it was tired**
+               **The Cat sat on the mat because it was tired**
 
 In this sentence "It" refers to "Cat". Transformer mathematically understands that "it" refers to cat with relationship between words using
 Key, Values and Queries. 
