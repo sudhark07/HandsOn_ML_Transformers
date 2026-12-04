@@ -45,7 +45,7 @@ Key, Values and Queries.
 4. Multi-Head Attention: The model runs multiple self-attention mechanisms in parallel ("heads"), allowing it to track grammar, context, and relationships simultaneously.
 
 <p align="center">
-<img src="../images/multihead_attention.png" alt="Multi-head attention" width="650" />
+<img src="../images/multi-head%20attention.png" alt="Multi-head attention" width="650" />
 </p>p>
 
 6. Feed-Forward Networks: After gathering context through attention, each token passes through standard neural network layers to transform the information. It contains 2028 dimension of neurons, Hidden Layer where more weight calculations happen.  
