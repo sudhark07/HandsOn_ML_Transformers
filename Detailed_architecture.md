@@ -4,9 +4,9 @@ Traditional neural networks like,
 2. LSTM (Long Short-Term Memory) network
 3. GRU
 
-those were parsing the sentences -  word by word sequentially, which consumes more memory but no context understanding.
+Parse the sentences -  word by word sequentially, which consumes more memory but no context understanding.
 
-they limits parallelization and slows training on long sequences. **More memory** not equal to **context**
+They limits parallelization and slows training on long sequences. **More memory** not equal to **context**
 
 **RNN (Recurrent Neural Network) Limitations**
 
