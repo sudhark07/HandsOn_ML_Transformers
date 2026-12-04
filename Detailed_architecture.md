@@ -42,13 +42,18 @@ Key, Values and Queries.
 2. Positional Encoding: Because Transformers process all words at once, they lose track of word order. Positional encodings add mathematical signals to each vector so the model knows where each word sits in the sentence.  
                          Eg. "Man bites dog" vs "Dog bites Man".  
 3. Self-Attention (The Core Engine): Each word compares itself to every other word in the sequence to decide what to focus on. For example, in "The animal didn't cross the street because it was too tired," self-attention connects "it" strongly to "animal" rather than "street."  
-4. Multi-Head Attention: The model runs multiple self-attention mechanisms in parallel ("heads"), allowing it to track grammar, context, and relationships simultaneously.  
-5. Feed-Forward Networks: After gathering context through attention, each token passes through standard neural network layers to transform the information. It contains 2028 dimension of neurons, Hidden Layer where more weight calculations happen.  
-6. Masked Multi-head attention:  
-7. Mult-head Cross attention. 
-8. Normalization layer - Stabilizes unstability in connections triggered in multiple neurons by feed forward  network.  
-9. Linear. 
-10. SoftMax. 
+4. Multi-Head Attention: The model runs multiple self-attention mechanisms in parallel ("heads"), allowing it to track grammar, context, and relationships simultaneously.
+
+<p align="center">
+<img src="../images/multihead_attention.png" alt="Multi-head attention" width="650" />
+</p>p>
+
+6. Feed-Forward Networks: After gathering context through attention, each token passes through standard neural network layers to transform the information. It contains 2028 dimension of neurons, Hidden Layer where more weight calculations happen.  
+7. Masked Multi-head attention:  
+8. Mult-head Cross attention. 
+9. Normalization layer - Stabilizes unstability in connections triggered in multiple neurons by feed forward  network.  
+10. Linear. 
+11. SoftMax. 
 
 **Encoder - Understand (e.g., BERT):** Reads the whole input bidirectionally to understand context—ideal for classification, search, and sentiment analysis. Output would be conceptual embeddings.  
 **Decoder - Generate (e.g., GPT):** Generates text one token at a time while masking future words—ideal for text generation and chat.  
